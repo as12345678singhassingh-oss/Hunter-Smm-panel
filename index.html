@@ -1,31 +1,3 @@
 <!doctype html>
-<html lang="en"><head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#090d18"><title>Hunter SMM Panel</title>
-<link rel="stylesheet" href="style.css">
-<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
-<script src="config.js"></script><script defer src="app.js"></script>
-</head><body>
-<header><div class="brand"><span class="mark">H</span><div><b>Hunter SMM Panel</b><small>MARKETING SERVICES PORTAL</small></div></div><button id="logout" class="secondary hidden">Log out</button></header>
-<main>
-<div class="warning"><b>Production setup:</b> Configure Supabase in config.js and deploy the Edge Functions. No payments or external delivery provider are connected yet.</div>
-<section id="auth" class="panel auth"><h1>Welcome to Hunter</h1><p>Sign in or create an account.</p>
-<label>Email<input id="email" type="email" autocomplete="email" placeholder="you@example.com"></label>
-<label>Password<input id="password" type="password" autocomplete="current-password" minlength="8" placeholder="At least 8 characters"></label>
-<div class="actions"><button id="signup">Create account</button><button id="signin" class="secondary">Sign in</button></div><p id="authMsg" class="message"></p></section>
-<div id="portal" class="hidden">
-<section class="hero"><div><small>YOUR WORKSPACE</small><h1>Dashboard</h1><p>Manage legitimate content and marketing-support orders.</p></div><div class="balance"><small>Wallet balance</small><strong id="balance">—</strong><small>Ledger balance · credits only</small></div></section>
-<div class="layout">
-<section class="panel"><h2>Available services</h2><div id="services" class="serviceList">Loading…</div></section>
-<section class="panel"><h2>Place an order</h2>
-<label>Service<select id="service"><option value="">Choose a service</option></select></label>
-<label>Target HTTPS URL<input id="target" type="url" placeholder="https://your-site.example"></label>
-<label>Quantity<input id="quantity" type="number" min="1" max="100000" value="1"></label>
-<button id="place">Place order</button><p id="orderMsg" class="message"></p>
-<p class="muted">Orders are saved as pending. No service is delivered until a legitimate provider integration is configured.</p></section>
-</div>
-<section class="panel"><h2>Your order history</h2><div class="tableWrap"><table><thead><tr><th>Created</th><th>Service</th><th>Target</th><th>Qty</th><th>Total</th><th>Status</th></tr></thead><tbody id="orders"><tr><td colspan="6">Sign in to load orders.</td></tr></tbody></table></div></section>
-<section id="adminPanel" class="panel hidden"><h2>Admin overview</h2><p>Admin account detected. Wallet adjustments must be performed through the protected Edge Function after verifying a real payment or approved refund.</p><div class="adminGrid"><label>User UUID<input id="adjustUser" placeholder="Auth user UUID"></label><label>Amount (+ credit / − debit)<input id="adjustAmount" type="number" step="0.01"></label><label>Reason<input id="adjustNote" placeholder="Verified refund / correction"></label></div><button id="adjust">Apply audited adjustment</button><p id="adminMsg" class="message"></p></section>
-</div>
-</main><footer>Hunter SMM Panel · Secure starter · Use only authorized marketing services</footer>
-</body></html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Hunter SMM Panel</title><link rel="stylesheet" href="style.css"></head>
+<body><main class="shell"><header><div class="mark">H</div><div><h1>Hunter SMM Panel</h1><p>Premium service dashboard</p></div></header><section class="panel"><h2>Connect your account</h2><p id="status">Add your Supabase URL and Publishable key in config.js, then reload this page.</p><div class="auth"><input id="email" type="email" placeholder="Email"><input id="password" type="password" placeholder="Password"><button id="signup">Create account</button><button id="login" class="secondary">Sign in</button></div></section><section class="panel"><h2>Dashboard</h2><p>After signing in, your connected dashboard can be extended with legitimate marketing services.</p></section><footer>Hunter SMM Panel · Starter scaffold</footer></main><script src="config.js"></script><script type="module" src="app.js"></script></body></html>

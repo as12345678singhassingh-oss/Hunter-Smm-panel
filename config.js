@@ -1,6 +1,6 @@
-// Paste your Supabase Project URL and anon/public key here.
-// Never put the service_role key in this file.
-window.HUNTER_CONFIG = {
-  SUPABASE_URL: "https://YOUR_PROJECT_ID.supabase.co",
-  SUPABASE_ANON_KEY: "YOUR_SUPABASE_ANON_KEY"
+// Add your Supabase Project URL and Publishable key below.
+// Never put a Supabase Secret/service-role key in this browser file.
+window.SUPABASE_CONFIG = {
+  url: "YOUR_PROJECT_URL",
+  anonKey: "YOUR_PUBLISHABLE_KEY"
 };
