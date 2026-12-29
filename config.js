@@ -1,6 +1,6 @@
-// Add your Supabase Project URL and Publishable key below.
-// Never put a Supabase Secret/service-role key in this browser file.
-window.SUPABASE_CONFIG = {
-  url: "https://rblgsaqwenfpzxgmusbg.supabase.co/rest/v1/",
-  anonKey: "sb_publishable__IavPpE32WdUIhPCCuZxUw_9ks69eDQ"
+
+window.HUNTER_CONFIG = {
+  SUPABASE_URL: "https://rblgsaqwenfpzxgmusbg.supabase.co",
+  SUPABASE_ANON_KEY: "अपनी_मौजूदा_sb_publishable_की_यहाँ_डालें"
 };
+
